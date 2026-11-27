@@ -856,6 +856,25 @@ I stand, I stand",
       "tags": ["epic", "nordic", "myth"],
       "lyrics": "",
       "created_at": "2026-11-15T03:42:00Z"
+    },
+     {
+      "id": "s0037",
+      "title": "I Crossed Nine Realms for You",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/I%20Crossed%20Nine%20Realms%20for%20You.jpg",
+      "audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/I%20Crossed%20Nine%20Realms%20for%20You.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/I%20Crossed%20Nine%20Realms%20for%20You.mp3",
+      "duration_seconds": 187,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-11-27T00:00:00Z"
     }
   ]
 }
