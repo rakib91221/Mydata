@@ -13,13 +13,13 @@
     "app_id": "ca-app-pub-8187592720077455~7455662572",
     "banner": {
       "enabled": true,
-      "unit_id": "ca-app-pub-8187592720077455/3815800467",
+      "unit_id": "ca-app-pub-3940256099942544/6300978111",
       "type": "adaptive",
       "screens": ["home", "search", "library"]
     },
     "interstitial": {
       "enabled": true,
-      "unit_id": "ca-app-pub-8187592720077455/7232301293",
+      "unit_id": "ca-app-pub-3940256099942544/1033173712",
       "show_every_n_songs": 4,
       "min_interval_seconds": 0,
       "max_per_session": 20,
@@ -27,7 +27,7 @@
     },
     "rewarded": {
       "enabled": true,
-      "unit_id": "ca-app-pub-8187592720077455/5497829052",
+      "unit_id": "ca-app-pub-3940256099942544/5224354917",
       "unlock_duration_minutes": 2880,
       "max_unlocks_per_day": 20
     }
