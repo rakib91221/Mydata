@@ -1,0 +1,21 @@
+{
+  "adsEnabled": true,
+  "testMode": true,
+  "banner": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "position": "BOTTOM_CENTER",
+    "size": "ADAPTIVE_BANNER"
+  },
+  "interstitial": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "every": 3,
+    "minGapSec": 90,
+    "firstLevel": 3
+  },
+  "rewarded": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/5224354917"
+  }
+}
