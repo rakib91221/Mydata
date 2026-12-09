@@ -1,5 +1,5 @@
 {
-  "adsEnabled": false,
+  "adsEnabled": true,
   "testMode": true,
   "banner": {
     "enabled": true,
