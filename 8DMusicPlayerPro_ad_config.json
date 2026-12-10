@@ -20,10 +20,10 @@
     "ad_unit_id": "ca-app-pub-3940256099942544/2247696110"
   },
   "app_update": {
-    "enabled": false,
+    "enabled": true,
     "force_update": true,
-    "min_version_code": 2,
-    "latest_version_code": 2,
+    "min_version_code": 3,
+    "latest_version_code": 4,
     "latest_version_name": "1.0.1",
     "title": "Update Available",
     "message": "A new version of 8D Music Player Pro is available with important improvements and fixes. Please update to continue.",
