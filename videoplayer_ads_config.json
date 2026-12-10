@@ -12,9 +12,9 @@
   "interstitial_cooldown_seconds": 180,
   "in_app_update": {
     "enabled": true,
-    "latest_version_code": 2,
-    "min_supported_version_code": 1,
-    "force_update": false,
+    "latest_version_code": 4,
+    "min_supported_version_code": 3,
+    "force_update": true,
     "update_type": "flexible",
     "title": "New Update Available",
     "message": "Update to the latest version for better performance and bug fixes.",
