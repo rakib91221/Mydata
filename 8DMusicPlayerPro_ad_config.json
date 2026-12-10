@@ -1,5 +1,5 @@
 {
-  "ads_enabled": true,
+  "ads_enabled": false,
   "banner_ad": {
     "enabled": true,
     "ad_unit_id": "ca-app-pub-3940256099942544/6300978111"
