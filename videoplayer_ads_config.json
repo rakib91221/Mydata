@@ -1,17 +1,23 @@
 {
-  "ads_enabled": false,
+  "ads_enabled": true,
   "banner_enabled": true,
   "interstitial_enabled": true,
   "native_enabled": true,
-  "app_open_enabled": true,
   "ad_units": {
     "banner": "ca-app-pub-3940256099942544/6300978111",
     "interstitial": "ca-app-pub-3940256099942544/1033173712",
-    "native": "ca-app-pub-3940256099942544/2247696110",
-    "app_open": "ca-app-pub-3940256099942544/9257395921"
+    "native": "ca-app-pub-3940256099942544/2247696110"
   },
   "interstitial_interval_videos": 3,
   "interstitial_cooldown_seconds": 180,
-  "app_open_cooldown_hours": 4
+  "in_app_update": {
+    "enabled": true,
+    "latest_version_code": 2,
+    "min_supported_version_code": 1,
+    "force_update": false,
+    "update_type": "flexible",
+    "title": "New Update Available",
+    "message": "Update to the latest version for better performance and bug fixes.",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.nilasharafi.eightdvideoplayer"
+  }
 }
-
