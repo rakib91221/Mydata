@@ -12,12 +12,18 @@
     "rewarded_enabled": true,
     "native_enabled": false
   },
-  "app_config": {
+    "app_config": {
     "privacy_policy_url": "https://sites.google.com/view/anime-girl-wallpaper-4k/",
     "terms_url": "https://sites.google.com/view/anime-girl-terms-4k/",
     "contact_email": "support@example.com",
     "more_apps_url": "https://play.google.com/store/apps/developer?id=Litton+Apps+Development",
-    "screenshot_protection_enabled": true
+    "screenshot_protection_enabled": true,
+    "force_update_enabled": true,
+    "is_force_update": true,
+    "latest_version_code": 3,
+    "update_title": "New Update Available!",
+    "update_message": "Please update to the latest version for new wallpapers and bug fixes.",
+    "update_url": "https://play.google.com/store/apps/details?id=com.nilasha.animegirl"
   },
   "moreApps": [
         {
